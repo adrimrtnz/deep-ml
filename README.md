@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**50** solved · 40 problems · 0 labs · 10 math · 0 intuition
+**51** solved · 40 problems · 0 labs · 10 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -67,6 +67,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-11-03 | [solution](math/0012-inverse-and-rank) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-11-02 | [solution](math/0010-matrix-multiplication) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-11-03 | [solution](math/0008-vector-norms-and-linear-independence) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-18 | [solution](intuition/fair-share-fair-share) |
 
 ---
 
